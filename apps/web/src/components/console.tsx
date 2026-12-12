@@ -720,7 +720,7 @@ export function Console({ view = 'overview', incidentId }: { view?: string; inci
               {connected ? 'API connected' : 'Connecting to API'}
             </Badge>
             <span className="topbar-demo">SYNTHETIC DATA</span>
-            <span className="operator-avatar" aria-label="Demo operator">
+            <span className="operator-avatar" role="img" aria-label="Demo operator">
               OP
             </span>
           </div>

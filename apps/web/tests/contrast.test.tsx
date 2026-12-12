@@ -17,3 +17,8 @@ test('muted operational labels meet the 4.5:1 small-text contrast threshold', ()
     assert.ok(ratio >= 4.5, `${name} contrast ${ratio.toFixed(2)}:1 is below 4.5:1`);
   }
 });
+
+test('the visible synthetic operator avatar exposes a named image role', () => {
+  const console = readFileSync(new URL('../src/components/console.tsx', import.meta.url), 'utf8');
+  assert.match(console, /<span className="operator-avatar" role="img" aria-label="Demo operator">/);
+});
